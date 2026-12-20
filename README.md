@@ -56,7 +56,8 @@ An online retailer wants to understand its sales performance, best-selling produ
 
 ```
 ecommerce-sales-analytics/
-
+├── data/
+│   └── cleaned_data.csv
 ├── notebooks/
 │   ├── 01_data_exploration.ipynb
 │   ├── 02_data_cleaning.ipynb
@@ -74,7 +75,7 @@ ecommerce-sales-analytics/
 1. Install Python 3 and run `pip install notebook pandas numpy matplotlib seaborn`
 2. Download the dataset (link above) and place it in `data/raw_data.csv`
 3. Open the notebooks in order (01, 02, 03) with `jupyter notebook`
-4. 4. Import the cleaned CSV generated in step 3 into MySQL and run `sql/sql_queries.sql`
+4. Import the cleaned CSV generated in step 3 into MySQL and run `sql/sql_queries.sql`
 5. Open `dashboard/dashboard.pbix` in Power BI Desktop
 
 ## Author
